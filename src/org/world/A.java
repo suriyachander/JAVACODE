@@ -17,6 +17,9 @@ public class A {
 	String string = emp.get(1);
 	System.out.println(string);
 		
+	String string9 = emp.get(1);
+	System.out.println(string);
+		
 		
 		
 		
