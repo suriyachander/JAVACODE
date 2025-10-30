@@ -20,6 +20,15 @@ public class A {
 	String string9 = emp.get(1);
 	System.out.println(string);
 		
+	String string10 = emp.get(1);
+	System.out.println(string10);
+		
+	String string11 = emp.get(1);
+	System.out.println(string11);
+		
+	String string12 = emp.get(1);
+	System.out.println(string12);
+		
 		
 		
 		
